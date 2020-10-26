@@ -1,1 +1,1 @@
-# https://sedotwcjakarta.id/amp/
+# https://sedotwcjakarta.id
